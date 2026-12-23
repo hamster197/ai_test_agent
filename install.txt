@@ -1,0 +1,22 @@
+Это про локалку
+pip install torch==2.8.0 -f https://download.pytorch.org/whl/cpu-stable
+or
+RUN pip install torch==2.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
+or
+--find-links https://download.pytorch.org/whl/torch_stable.html
+torch==2.8.0+cpu
+
+docker build -t my-python-app .
+launchctl setenv OLLAMA_HOST "0.0.0.0"
+Затем полностью закройте Ollama  lsof -i :11434  Должно быть что-то вроде *:11434 вместо localhost:11434.
+docker run -e OLLAMA_BASE_URL=http://host.docker.internal:11434 ваш_образ
+
+
+for curl 
+curl --location 'http://0.0.0.0:8000/' \
+--header 'Content-Type: application/json' \
+--data '{
+  "question_string": "Яблоко"
+}'
+
+

@@ -1,0 +1,7 @@
+/media
+/__pycache__
+/.vscode
+/faiss_index
+/shell
+
+.env
