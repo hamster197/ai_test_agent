@@ -4,6 +4,6 @@ install docker
 
 docker build .
 docker compose up -d
-open http://0.0.0.0:8000/create for test app ana create faiss storage
+open http://0.0.0.0:8000/create for create faiss storage
 
 /work/work_noi/sait_agent/app
